@@ -1,4 +1,4 @@
-FROM cgr.dev/chainguard/go@sha256:e69d8becae614abc5037093bead1f40bd031dd3483657f0cbeaa7e2c9e044a66 AS builder
+FROM cgr.dev/chainguard/go@sha256:a511fcd77dfae89e28cea07d9febda45a03bd3e762489e848d8a49fa6eaa8200 AS builder
 
 ARG VERSION=dev
 
